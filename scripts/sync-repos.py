@@ -13,7 +13,15 @@ from pathlib import Path
 
 USERS = ["amitb-gpu", "amitb-quantum"]
 # Repos that are infrastructure for the site itself, not showcase projects.
-EXCLUDED = {"amit-brahmbhatt.dev"}
+# Also excluded by Amit's call (2026-12-26): elsd-timestamps (ELSD-adjacent)
+# and the Cyber-Circuit / HexaGrid product and website repos.
+EXCLUDED = {
+    "amit-brahmbhatt.dev",
+    "elsd-timestamps",
+    "cybercircuit",
+    "cybercircuit-site",
+    "hexagrid-site",
+}
 # A repo pushed within this many days counts as "active" (unless archived).
 ACTIVE_DAYS = 180
 
