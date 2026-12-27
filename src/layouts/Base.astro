@@ -36,6 +36,7 @@ const path = Astro.url.pathname;
         </a>
         <nav>
           <a href="/" class={path === "/" || path.startsWith("/work") ? "active" : ""}>Work</a>
+          <a href="/projects" class={path.startsWith("/projects") ? "active" : ""}>Projects</a>
           <a href="/blog" class={path.startsWith("/blog") ? "active" : ""}>Writing</a>
           <a href="/lab" class={path.startsWith("/lab") ? "active" : ""}>Lab</a>
           <a href="/about" class={path.startsWith("/about") ? "active" : ""}>About</a>
